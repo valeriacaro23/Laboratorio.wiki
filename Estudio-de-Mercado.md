@@ -1,30 +1,28 @@
-# Monetización
+# Estudio de Mercado
 
-## Modelos propuestos
+## Sistemas similares existentes
 
-| Modelo | Descripción | Precio estimado |
+| Sistema | Fortalezas | Debilidades |
 |---|---|---|
-| **SaaS institucional** | Licencia anual por universidad según número de laboratorios | $500 - $2000 USD/año |
-| **Freemium** | Hasta 5 laboratorios gratis, pago por funciones avanzadas | $0 - $300 USD/año |
-| **Soporte y mantenimiento** | Contrato mensual de soporte técnico por institución | $100 - $500 USD/mes |
-| **Implementación** | Cobro por instalación, configuración e integración | $500 - $1500 USD único |
+| **EMS Campus** | Completo, integrado con ERP universitario | Muy costoso, complejo de implementar |
+| **Skedda** | Interfaz moderna, fácil de usar | No especializado en laboratorios universitarios |
+| **Resource Guru** | Buena gestión de recursos | Sin control de roles académicos |
+| **Google Calendar** | Gratuito, ampliamente conocido | Sin validaciones de negocio ni reportes |
+| **Hojas de cálculo** | Cero costo de implementación | Solapamientos frecuentes, sin trazabilidad |
 
-## Estrategia de visibilidad
+## Diferenciadores de nuestro sistema
 
-- Presentación en ferias académicas y congresos de tecnología educativa
-- Alianzas con universidades piloto para generar casos de éxito
-- Publicación en repositorios académicos y GitHub público
-- Demo pública accesible desde URL de producción
-- Documentación completa en GitHub Wiki
-- SEO enfocado en términos como "sistema reservas laboratorios universitarios Colombia"
+| Característica | Nuestro sistema | Competencia |
+|---|---|---|
+| Especializado en contexto universitario colombiano | ✅ | ❌ |
+| Control de roles académicos (Coordinador, Docente) | ✅ | Parcial |
+| Validaciones de negocio (capacidad, solapamiento) | ✅ | Parcial |
+| Open source y desplegable en nube propia | ✅ | ❌ |
+| Arquitectura moderna de bajo costo operativo | ✅ | ❌ |
+| Auditoría completa de todas las acciones | ✅ | Parcial |
+| Bloqueo de fechas especiales por laboratorio | ✅ | ❌ |
+| API REST documentada con Swagger | ✅ | Parcial |
 
-## Costos operativos estimados
+## Conclusión
 
-| Servicio | Costo mensual |
-|---|---|
-| Railway / Render (backend) | $0 - $20 USD |
-| Base de datos en nube | $0 - $15 USD |
-| Dominio | $1 USD |
-| **Total** | **$1 - $36 USD/mes** |
-
-El bajo costo operativo hace viable el modelo freemium como punto de entrada para instituciones pequeñas.
+El sistema resuelve una necesidad real no cubierta por soluciones genéricas de agendamiento. Su especialización en el contexto universitario colombiano, combinada con bajo costo de implementación y arquitectura moderna, lo posiciona como alternativa viable frente a soluciones costosas como EMS Campus.
